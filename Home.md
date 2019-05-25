@@ -1,5 +1,7 @@
 L[l][E](http://acloudfan.com/node/44/download/307be13a7f114680ec88bf79c0c319e4)(http://acloudfan.com/node/44/download/307be13a7f114680ec88bf79c0c319e4http://acloudfan.com/node/44/download/307be13a7f114680ec88bf79c0c319e4)
 
+$ git clone https://github.com/hyperledger/fabric-samples.git
+
 
 http://www.codebind.com/linux-tutorials/install-curl-ubuntu-16-04/
 
